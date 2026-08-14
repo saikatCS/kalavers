@@ -1,0 +1,1 @@
+DELETE FROM public.inquiries WHERE email = 't@example.com';
