@@ -1,4 +1,4 @@
-import logo from "@/assets/logo.png";
+import logo from "@/assets/logo.jpeg";
 import { CosmicBackground } from "@/components/kalavers/CosmicBackground";
 import { AtomOrbit } from "@/components/kalavers/AtomOrbit";
 import { Countdown } from "@/components/kalavers/Countdown";
@@ -11,7 +11,7 @@ export default function Index() {
 
       <header className="mx-auto flex max-w-6xl items-center justify-between px-6 py-6 sm:px-10">
         <span className="font-display text-sm font-semibold tracking-[0.42em] text-navy">
-          KALAVERS
+          CRETOVERSE 
         </span>
 
         <span className="flex items-center gap-2 text-[0.6rem] uppercase tracking-[0.24em] text-muted-foreground">
@@ -32,14 +32,14 @@ export default function Index() {
 
           <div className="animate-reveal">
             <p className="text-[0.62rem] uppercase tracking-[0.42em] text-violet">
-              Kalavers • Launching soon
+              Cretoverse • Launching soon
             </p>
 
             <h1 className="mt-6 font-grotesk text-[2.6rem] font-semibold leading-[1.03] tracking-[-0.035em] text-navy sm:text-[3.4rem] lg:text-[4.2rem]">
               WE&apos;RE BUILDING
               <br />
               <span className="font-bold">
-                YOUR CREATIVE WORLD.
+                YOUR CREATIVE UNIVERSE.
               </span>
             </h1>
 
@@ -107,7 +107,7 @@ export default function Index() {
             </h2>
 
             <p className="mt-3 text-sm text-muted-foreground">
-              Be the first to know when Kalavers launches.
+              Be the first to know when Cretoverse launches.
             </p>
 
             <div className="mt-9">
@@ -122,7 +122,7 @@ export default function Index() {
       <footer className="mx-auto flex max-w-6xl flex-col gap-2 border-t border-border/70 px-6 py-8 text-[0.6rem] uppercase tracking-[0.28em] text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:px-10">
 
         <span>
-          Kalavers © 2026
+          Cretoverse © 2026
         </span>
 
         <span>
