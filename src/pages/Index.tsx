@@ -124,11 +124,14 @@ export default function Index() {
         <span>
           Cretoverse © 2026
         </span>
-
+      <div className="flex flex-col items-center gap-1 test-center">
         <span>
           Create • Inspire • Connect
         </span>
-
+        <span className="text-[0.5rem] tracking-[0.2em] opacity-80">
+          Designed & Developed by Webinnovex360 
+        </span>
+        </div>
         <span>
           Launching 30 October 2026
         </span>
